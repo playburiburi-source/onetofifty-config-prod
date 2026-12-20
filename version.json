@@ -28,5 +28,35 @@
   "platforms": [
     {"os":"android","min":"2.0.0","latest":"2.0.6"},
     {"os":"ios","min":"2.0.0","latest":"2.0.6"}
-  ]
+  ],
+  "notice": {
+    "id": "2026-12-20-yearend-sale",
+    "title": [
+      {"lang":"en","text":"Year-End Sale"},
+      {"lang":"ko","text":"연말 세일"},
+      {"lang":"ja","text":"年末セール"},
+      {"lang":"de","text":"Jahresend-Sale"},
+      {"lang":"fr","text":"Promo de fin d’année"},
+      {"lang":"es","text":"Rebajas de fin de año"},
+      {"lang":"pt-BR","text":"Promoção de fim de ano"},
+      {"lang":"it","text":"Saldi di fine anno"},
+      {"lang":"zh-Hant","text":"年末特惠"},
+      {"lang":"zh-Hans","text":"年末特惠"},
+      {"lang":"ru","text":"Новогодняя распродажа"}
+    ],
+    "text": [
+      {"lang":"en","text":"Thanks for playing with us this year!\nPremium is on sale until New Year’s Day — check the Shop."},
+      {"lang":"ko","text":"올 한 해 함께해 주셔서 고마워요.\n새해 첫날까지 프리미엄을 할인된 가격에 드려요. 상점에서 확인해 보세요."},
+      {"lang":"ja","text":"今年も遊んでくれてありがとうございました。\n元日まで、プレミアムがお得になっています。ショップをのぞいてみてください。"},
+      {"lang":"de","text":"Danke, dass du dieses Jahr dabei warst!\nBis Neujahr gibt’s Premium günstiger – schau mal im Shop vorbei."},
+      {"lang":"fr","text":"Merci d’avoir joué avec nous cette année !\nPremium est à prix réduit jusqu’au jour de l’An. Faites un tour dans la boutique."},
+      {"lang":"es","text":"¡Gracias por jugar con nosotros este año!\nPremium está rebajado hasta el 1 de enero. Pásate por la tienda."},
+      {"lang":"pt-BR","text":"Valeu por jogar com a gente este ano!\nO Premium está com desconto até 1º de janeiro. Dá uma olhada na loja."},
+      {"lang":"it","text":"Grazie per aver giocato con noi quest’anno!\nFino a Capodanno Premium è in offerta: fai un salto nel negozio."},
+      {"lang":"zh-Hant","text":"謝謝你這一年的陪伴！\n進階版優惠到元旦為止，快到商店看看吧。"},
+      {"lang":"zh-Hans","text":"感谢你这一年的陪伴！\n高级版优惠持续到元旦，快去商店看看吧。"},
+      {"lang":"ru","text":"Спасибо, что играли с нами в этом году!\nДо 1 января Премиум со скидкой — загляните в магазин."}
+    ]
+  },
+  "sale_until": "2027-01-01"
 }
