@@ -10,7 +10,8 @@
     {"lang":"it","text":"Nuova skin DOLCE!\nConcludi una sfida con un amico\nin una stanza privata\nper sbloccarla."},
     {"lang":"zh-Hant","text":"新造型「甜蜜」登場！\n和朋友在好友房\n完成一場對戰即可解鎖。"},
     {"lang":"zh-Hans","text":"新皮肤「甜蜜」上线！\n和朋友在好友房\n完成一场对战即可解锁。"},
-    {"lang":"ru","text":"Новый скин «СЛАДКОЕ»!\nЗавершите дуэль с другом\nв приватной комнате,\nчтобы открыть его."}
+    {"lang":"ru","text":"Новый скин «СЛАДКОЕ»!\nЗавершите дуэль с другом\nв приватной комнате,\nчтобы открыть его."},
+    {"lang":"vi","text":"Skin mới NGỌT NGÀO đã có!\nHoàn thành một trận đối kháng\nvới bạn bè trong phòng riêng\nđể mở khóa."}
   ],
   "news": [
     {"lang":"en","text":"New skin ANIMAL PALS is here!\nA cat, an owl and a sheep are waiting."},
@@ -23,7 +24,8 @@
     {"lang":"it","text":"Nuova skin: AMICI ANIMALI!\nGatto, gufo e pecora ti aspettano."},
     {"lang":"zh-Hant","text":"新造型「動物朋友」登場！\n貓咪、貓頭鷹和綿羊在等你喔。"},
     {"lang":"zh-Hans","text":"新皮肤「动物朋友」上线啦！\n小猫、猫头鹰和小羊在等你哦。"},
-    {"lang":"ru","text":"Новый скин\n«ДРУЗЬЯ-ЗВЕРЯТА»!\nКотик, сова и овечка уже ждут."}
+    {"lang":"ru","text":"Новый скин\n«ДРУЗЬЯ-ЗВЕРЯТА»!\nКотик, сова и овечка уже ждут."},
+    {"lang":"vi","text":"Skin mới BẠN THÚ đã có!\nMèo, cú và cừu đang chờ bạn."}
   ],
   "platforms": [
     {"os":"android","min":"2.0.0","latest":"2.0.6"},
@@ -42,7 +44,8 @@
       {"lang":"it","text":"Saldi di fine anno"},
       {"lang":"zh-Hant","text":"年末特惠"},
       {"lang":"zh-Hans","text":"年末特惠"},
-      {"lang":"ru","text":"Новогодняя распродажа"}
+      {"lang":"ru","text":"Новогодняя распродажа"},
+      {"lang":"vi","text":"Khuyến mãi cuối năm"}
     ],
     "text": [
       {"lang":"en","text":"Thanks for playing with us this year!\nPremium is on sale until New Year’s Day — check the Shop."},
@@ -55,7 +58,8 @@
       {"lang":"it","text":"Grazie per aver giocato con noi quest’anno!\nFino a Capodanno Premium è in offerta: fai un salto nel negozio."},
       {"lang":"zh-Hant","text":"謝謝你這一年的陪伴！\n進階版優惠到元旦為止，快到商店看看吧。"},
       {"lang":"zh-Hans","text":"感谢你这一年的陪伴！\n高级版优惠持续到元旦，快去商店看看吧。"},
-      {"lang":"ru","text":"Спасибо, что играли с нами в этом году!\nДо 1 января Премиум со скидкой — загляните в магазин."}
+      {"lang":"ru","text":"Спасибо, что играли с нами в этом году!\nДо 1 января Премиум со скидкой — загляните в магазин."},
+      {"lang":"vi","text":"Cảm ơn bạn đã chơi cùng chúng tôi năm nay!\nPremium đang giảm giá đến hết ngày 1/1 — ghé Cửa hàng xem nhé."}
     ]
   },
   "sale_until": "2027-01-01"
